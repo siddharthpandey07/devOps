@@ -5,6 +5,8 @@
 ![CI](https://github.com/siddharthpandey07/devOps/actions/workflows/ci.yml/badge.svg)
 ![CodeQL](https://github.com/siddharthpandey07/devOps/actions/workflows/codeql.yml/badge.svg)
 ![Secret Scan](https://github.com/siddharthpandey07/devOps/actions/workflows/secret-scan.yml/badge.svg)
+![Deploy](https://github.com/siddharthpandey07/devOps_project/actions/workflows/deploy.yml/badge.svg)
+
 
 This repository demonstrates a minimal Node.js API with CI/CD, linting, tests, static code analysis (CodeQL), and secret scanning (Gitleaks + Secretlint pre-commit).
 
