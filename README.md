@@ -2,19 +2,19 @@
 
 ### Build Status
 
-![CI](https://github.com/siddharthpandey07/devOps_project/actions/workflows/ci.yml/badge.svg)
-![CodeQL](https://github.com/siddharthpandey07/devOps_project/actions/workflows/codeql.yml/badge.svg)
-![Secret Scan](https://github.com/siddharthpandey07/devOps_project/actions/workflows/secret-scan.yml/badge.svg)
+![CI](https://github.com/siddharthpandey07/devOps/actions/workflows/ci.yml/badge.svg)
+![CodeQL](https://github.com/siddharthpandey07/devOps/actions/workflows/codeql.yml/badge.svg)
+![Secret Scan](https://github.com/siddharthpandey07/devOps/actions/workflows/secret-scan.yml/badge.svg)
 
 This repository demonstrates a minimal Node.js API with CI/CD, linting, tests, static code analysis (CodeQL), and secret scanning (Gitleaks + Secretlint pre-commit).
 
 ### 🌐 Live Demo
 
-**Application URL:** https://your-app-url.onrender.com
+**Application URL:** https://devops-siddharth.onrender.com
 
 **Try it out:**
-- Health Check: https://your-app-url.onrender.com/health
-- API Greeting: https://your-app-url.onrender.com/api/hello?name=YourName
+- Health Check: https://devops-siddharth.onrender.com/health
+- API Greeting: https://devops-siddharth.onrender.com/api/hello?name=Siddharth
 
 *(Replace `your-app-url.onrender.com` with your actual Render URL after deployment)*
 
