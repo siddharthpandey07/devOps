@@ -1,0 +1,48 @@
+{
+  "name": "devsecops-demo-node",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --runInBand",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "secretlint": "secretlint \"**/*\" --ignore-pattern \".git/**\"",
+    "prepare": "husky install"
+  },
+  "keywords": [
+    "devsecops",
+    "cicd",
+    "node",
+    "express",
+    "security",
+    "codeql",
+    "gitleaks",
+    "secretlint"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@secretlint/secretlint-rule-preset-recommend": "^7.0.7",
+    "eslint": "^8.57.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-n": "^16.5.0",
+    "eslint-plugin-promise": "^6.6.0",
+    "husky": "^9.1.6",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.7",
+    "secretlint": "^7.0.7",
+    "supertest": "^7.0.0"
+  }
+}
+
